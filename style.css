@@ -101,3 +101,15 @@ a:hover {
     color: black;
     text-decoration: underline; /* Subrayado al pasar el ratón */
 }
+
+a img {
+    margin-bottom: 0;
+}
+
+a p {
+    font-size: 11px;
+    margin-top: 7px;
+    margin-bottom: 0;
+    line-height: 1.2;
+    text-align: center;
+}
