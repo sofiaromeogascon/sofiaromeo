@@ -5,16 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cuerpoacuerpo</title>
     <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
     <cuerpoacuerpo>
     <img src="Imagenes/cuerpo a cuerpo (4).webp" alt="Cuerpo a cuerpo" width="1050">   
-      <p><em>Cuerpo a cuerpo</em>, 2024, Fotografías hechas por Rebecca Tolosa Gilroy.</p>
+
+    <div class="pie">
+    <p><em>Cuerpo a cuerpo</em>, 2024, Fotografías hechas por Rebecca Tolosa Gilroy.</p>
+    <button class="info" onclick="mostrarInfo(this)">info</button>
+    </div>
+
+<p class="descripcion">
+    Proyecto realizado para el Centro de Arte Contemporáneo de Can Sisteré, Santa Coloma.
+</p>
+
     <img src="Imagenes/cuerpo a cuerpo (1).webp" alt="Cuerpo a cuerpo" width="1050"> 
     <img src="Imagenes/cuerpo a cuerpo (2).webp" alt="Cuerpo a cuerpo" width="1050">
     <img src="Imagenes/cuerpo a cuerpo (3).webp" alt="Cuerpo a cuerpo" width="540">
 </cuerpoacuerpo>
-   
+
+<script>
+function mostrarInfo(boton) {
+    const descripcion = boton.parentElement.nextElementSibling;
+    descripcion.classList.toggle('visible');
+
+    if (descripcion.classList.contains('visible')) {
+        boton.textContent = '-info';
+    } else {
+        boton.textContent = '+info';
+    }
+}
+</script>
 
 
 </body>
