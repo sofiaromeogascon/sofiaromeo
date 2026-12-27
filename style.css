@@ -20,7 +20,7 @@ body {    font-family: Helvetica, Arial, sans-serif;
 resonants {
     display: flex;
     flex-direction: column; /* Apila imagen y texto uno debajo del otro */
-    align-items: center;    /* Centra horizontalmente */
+    align-items: flex-start;    /* Centra horizontalmente */
     justify-content: center;/* Centra verticalmente */
     text-align: center;     /* Centra las líneas de texto */
     margin: 20px auto;      /* Centra el bloque completo en la pantalla */
@@ -28,21 +28,58 @@ resonants {
 
 cuerpoacuerpo {
     display: flex;
-    flex-direction: column; /* Apila imagen y texto uno debajo del otro */
-    align-items: center;    /* Centra horizontalmente */
-    justify-content: center;/* Centra verticalmente */
-    text-align: center;     /* Centra las líneas de texto */
-    margin: 20px auto;      /* Centra el bloque completo en la pantalla */
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 40px auto;
+    gap: 0;
+}
+
+cuerpoacuerpo img {
+    margin: 0;
+}
+
+cuerpoacuerpo img + img {
+    margin-top: 40px;
+    }
+
+
+    cuerpoacuerpo p {
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: left;
+    margin: 15px 0 30px 0;
+    width: 400px;
+    white-space: nowrap;
 }
 
 ecosistemascomplejosybombeantes {
     display: flex;
     flex-direction: column; /* Apila imagen y texto uno debajo del otro */
-    align-items: center;    /* Centra horizontalmente */
+    align-items: flex-start;    /* Centra horizontalmente */
     justify-content: center;/* Centra verticalmente */
     text-align: center;     /* Centra las líneas de texto */
-    margin: 20px auto;      /* Centra el bloque completo en la pantalla */
+    margin: 40px auto;      /* Centra el bloque completo en la pantalla */
 }
+
+ecosistemascomplejosybombeantes img {
+    margin: 0;
+}
+
+ecosistemascomplejosybombeantes img + img {
+    margin-top: 40px;
+    }
+
+
+ecosistemascomplejosybombeantes p {
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: left;
+    margin: 15px 0 30px 0;
+    width: 400px;
+    white-space: nowrap;
+}
+
 
 spiraling {
     display: flex;
@@ -82,7 +119,7 @@ unacosadetrasdelaotra p {
     font-size: 12px;
     line-height: 1.3;
     text-align: left;
-    margin: 15px 0 0 0;
+    margin: 15px 0 30px 0;
     width: 400px;
     white-space: nowrap;
 }
