@@ -53,33 +53,6 @@ cuerpoacuerpo img + img {
     white-space: nowrap;
 }
 
-ecosistemascomplejosybombeantes {
-    display: flex;
-    flex-direction: column; /* Apila imagen y texto uno debajo del otro */
-    align-items: flex-start;    /* Centra horizontalmente */
-    justify-content: center;/* Centra verticalmente */
-    text-align: center;     /* Centra las líneas de texto */
-    margin: 40px auto;      /* Centra el bloque completo en la pantalla */
-}
-
-ecosistemascomplejosybombeantes img {
-    margin: 0;
-}
-
-ecosistemascomplejosybombeantes img + img {
-    margin-top: 40px;
-    }
-
-
-ecosistemascomplejosybombeantes p {
-    font-size: 12px;
-    line-height: 1.3;
-    text-align: left;
-    margin: 15px 0 30px 0;
-    width: 400px;
-    white-space: nowrap;
-}
-
 
 spiraling {
     display: flex;
@@ -102,24 +75,18 @@ encuentros {
 }
 
 
-unacosadetrasdelaotra {
-     display: flex;
-    flex-direction: column; /* Apila imagen y texto uno debajo del otro */
-    align-items: flex-start;    /* Centra horizontalmente */
-    justify-content: center;/* Centra verticalmente */
-    text-align: center;     /* Centra las líneas de texto */
-    margin: 40px auto;      /* Centra el bloque completo en la pantalla */
-}
-
+ecosistemascomplejosybombeantes img,
 unacosadetrasdelaotra img {
+    display: block;
     margin: 0;
 }
 
+ecosistemascomplejosybombeantes img + img,
 unacosadetrasdelaotra img + img {
     margin-top: 40px;
-    }
+}
 
-
+ecosistemascomplejosybombeantes p,
 unacosadetrasdelaotra p {
     font-size: 12px;
     line-height: 1.3;
@@ -128,6 +95,7 @@ unacosadetrasdelaotra p {
     width: 400px;
     white-space: nowrap;
 }
+
 cv {
     display: flex;
     flex-direction: column; /* Apila imagen y texto uno debajo del otro */
