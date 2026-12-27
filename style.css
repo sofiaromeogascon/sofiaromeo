@@ -103,17 +103,22 @@ encuentros {
 
 
 unacosadetrasdelaotra {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    margin: 40px auto;
-    gap: 0;
+     display: flex;
+    flex-direction: column; /* Apila imagen y texto uno debajo del otro */
+    align-items: flex-start;    /* Centra horizontalmente */
+    justify-content: center;/* Centra verticalmente */
+    text-align: center;     /* Centra las líneas de texto */
+    margin: 40px auto;      /* Centra el bloque completo en la pantalla */
 }
 
 unacosadetrasdelaotra img {
     margin: 0;
 }
+
+unacosadetrasdelaotra img + img {
+    margin-top: 40px;
+    }
+
 
 unacosadetrasdelaotra p {
     font-size: 12px;
@@ -123,7 +128,6 @@ unacosadetrasdelaotra p {
     width: 400px;
     white-space: nowrap;
 }
-
 cv {
     display: flex;
     flex-direction: column; /* Apila imagen y texto uno debajo del otro */
