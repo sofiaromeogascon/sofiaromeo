@@ -13,7 +13,7 @@
 
     <div class="pie">
     <p><em>Cuerpo a cuerpo</em>, 2024, Fotografías hechas por Rebecca Tolosa Gilroy.</p>
-    <button class="info" onclick="mostrarInfo(this)">info</button>
+    <button class="info" onclick="mostrarInfo(this)">+info</button>
     </div>
 
 <p class="descripcion">
@@ -28,12 +28,41 @@
 <script>
 function mostrarInfo(boton) {
     const descripcion = boton.parentElement.nextElementSibling;
-    descripcion.classList.toggle('visible');
+    const estaAbierto = descripcion.classList.contains('visible');
 
-    if (descripcion.classList.contains('visible')) {
+    if (!estaAbierto) {
+        // ABRIR
+        descripcion.classList.add('visible');
         boton.textContent = '-info';
+        descripcion.style.overflow = 'hidden';
+
+        descripcion.animate([
+            { maxHeight: '0px', opacity: 0 },
+            { maxHeight: descripcion.scrollHeight + 'px', opacity: 1 }
+        ], {
+            duration: 350,
+            easing: 'ease-out',
+            fill: 'forwards'
+        });
+
     } else {
+        // CERRAR
         boton.textContent = '+info';
+        descripcion.style.overflow = 'hidden';
+
+        const animacion = descripcion.animate([
+            { maxHeight: descripcion.scrollHeight + 'px', opacity: 1 },
+            { maxHeight: '0px', opacity: 0 }
+        ], {
+            duration: 150,
+            easing: 'ease-in',
+            fill: 'forwards'
+        });
+
+        // Solo quita la clase .visible cuando termina de cerrarse por completo
+        animacion.onfinish = () => {
+            descripcion.classList.remove('visible');
+        };
     }
 }
 </script>
